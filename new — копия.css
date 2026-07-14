@@ -1,0 +1,302 @@
+/* ===== Сброс дефолтных отступов браузера ===== */
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+
+.text1 {
+    color: white;
+    align-items: center;
+    text-align: center;
+}
+
+.red {
+    color: red;
+}
+
+.green {
+    color: green;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.imggg {
+    width: 1000px;
+    max-width: 90%;
+    display: block;
+    margin: 0 auto 20px;
+    text-align: center;
+}
+
+.img2 {
+    width: 400px;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+
+.topnav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    background-color: rgba(10, 14, 20, 0.75);
+    backdrop-filter: blur(6px);
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+.topnav .logo {
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: red;
+    text-shadow: 0 0 10px red;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    padding-top: 70px;
+    box-sizing: border-box;
+}
+
+
+.div2 {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+}
+
+.section2 {
+    padding: 40px 20px;
+}
+
+
+.thediv {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    text-align: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.thediv > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.thediv > div:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.5);
+}
+
+h3 {
+    color: white;
+}
+
+.p2 {
+    color: white;
+    width: 300px;
+}
+
+
+.sec3 {
+    background-color: #0a0e14;
+    padding: 60px 20px 100px;
+    min-height: 40vh;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.p3 {
+    color: white;
+}
+
+.links {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer-divider {
+    width: 200px;
+    height: 1px;
+    background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.3), transparent);
+    margin: 25px auto;
+}
+
+.copyright {
+    color: #666;
+    font-size: 13px;
+    margin-top: 40px;
+}
+
+.ds {
+    color: #5865F2;
+}
+
+.tg {
+    color: #229ED9;
+}
+
+.sait {
+    color: rgb(188, 5, 5);
+}
+
+
+.text3 {
+    color: white;
+    align-items: center;
+    text-align: center;
+    margin-top: -50px;
+}
+
+.teext {
+    text-align: center;
+    color: dimgray;
+    opacity: 0.7;
+    width: 300px;
+    margin: 0 auto 80px;
+}
+
+.text5 {
+    color: white;
+    text-align: center;
+    font-size: 44px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* ===== Анимация появления при скролле ===== */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===== Плавное появление крупных блоков при загрузке ===== */
+header, .text3, .div2, .thediv, .sec3 {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+header.loaded, .text3.loaded, .div2.loaded, .thediv.loaded, .sec3.loaded {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* ===== Красная подсветка при наведении ===== */
+.div2 iframe {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.div2 iframe:hover {
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.6);
+    transform: scale(1.03);
+}
+
+a {
+    transition: text-shadow 0.3s ease;
+}
+
+a:hover {
+    text-shadow: 0 0 10px red;
+}
+
+img:hover {
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.5);
+    transition: box-shadow 0.3s ease;
+}
+
+/* ===== Кнопка "наверх" ===== */
+#toTopBtn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: red;
+    color: white;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, transform 0.2s ease;
+    z-index: 1000;
+}
+
+#toTopBtn.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+#toTopBtn:hover {
+    transform: scale(1.1);
+    background-color: darkred;
+}
